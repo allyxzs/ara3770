@@ -1,0 +1,33 @@
+{
+ "n": 3770,
+ "name": "Ages & Generations Cycle Planner",
+ "function": "plans cycles over generation spans from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync)",
+ "palette": "#65a30d",
+ "layout": "split",
+ "port": 37700,
+ "defaults": [
+  18250.0,
+  9125.0,
+  3.0,
+  15.0
+ ],
+ "result": [
+  2.0,
+  18253.0,
+  18268.0,
+  2607.57
+ ],
+ "inputs": [
+  "Span (days, your number)",
+  "Cycle length (days)",
+  "Buffer (days)",
+  "Start day-of-year (1-366)"
+ ],
+ "outputs": [
+  "Full cycles in span",
+  "Total with buffer (days)",
+  "End day-of-year (count)",
+  "Total weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"42\" r=\"30\" fill=\"#65a30d\" opacity=\".9\"/><path d=\"M60 66 V106 M60 84 L40 68 M60 78 L82 62\" stroke=\"#65a30d\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
